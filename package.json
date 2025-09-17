@@ -1,0 +1,27 @@
+{
+  "name": "talk-turkey-avatar",
+  "version": "1.0.0",
+  "description": "Interactive avatar with body language reading capabilities using Hume AI and HeyGen",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test:apis": "node scripts/test-apis.js",
+    "setup:guide": "node scripts/setup-guide.js",
+    "setup": "npm run setup:guide"
+  },
+  "keywords": ["avatar", "hume-ai", "heygen", "emotion-detection", "body-language"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
